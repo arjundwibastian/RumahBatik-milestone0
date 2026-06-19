@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Lato", sans-serif;
+  color: #333333;
+  background-color: #f9f7f3;
+  line-height: 1.6;
+}
+a {
+  text-decoration: none;
+  color: #2c3e50;
+}
+h1,
+h2,
+h3 {
+  font-family: "Playfair Display", serif;
+}
+
+/* Navbar Menu Styling */
+.navbar-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 3%;
+  flex-wrap: wrap;
+  position: relative;
+}
+.menu-toggle {
+  display: none;
+}
+.nav-links-container {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  /* background-color: lightgrey; */
+  position: absolute;
+  top: 100%;
+  background-color: #f9f7f3;
+  left: 0;
+  z-index: 999;
+  padding: 0.3rem 5%;
+}
+.menu-icon {
+  font-size: 2rem;
+  cursor: pointer;
+  color: #2c3e50;
+}
+.menu-toggle:checked ~ .nav-links-container {
+  display: flex;
+}
+ul {
+  list-style: none;
+}
+.nav-links a {
+  font-weight: 600;
+  transition: color 0.3s;
+  font-size: 1.2rem;
+}
+.nav-links a:hover {
+  color: #b76e22;
+  transition: 0.8s;
+}
+
+/* Header */
+.header-section {
+  background-color: #2c3e50;
+  height: 80vh;
+  color: white;
+  text-align: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0 1.5rem;
+}
+.header-title {
+  font-size: 2.5rem;
+}
+.header-desc {
+  font-size: 1.1rem;
+}
+
+/* main section */
+.about-section,
+.location-section {
+  padding: 4rem 5%;
+  background-color: #ffffff;
+}
+.location-section {
+  background-color: #f9f7f3; /* Off-white for contrast */
+}
+.split-container {
+  display: flex;
+  flex-direction: column; /* Stack image and text vertically on mobile */
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Image Block */
+.split-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); /* Reusing the floating depth effect */
+}
+.split-text {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.split-text h2 {
+  font-size: 1.4rem;
+}
+.split-text p {
+  font-size: 1.1rem;
+}
+.divider {
+  border-top: solid 0.2rem #b76e22;
+  width: 10rem;
+}
+.address-box {
+  background-color: white;
+  padding: 1rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border-left: solid 5px #b76e22;
+}
+/* footer */
+footer {
+  background-color: #2c3e50;
+  color: lightgray;
+  padding: 1rem 0.5rem;
+  border-style: none;
+  text-align: center;
+}
+
+/* desktop */
+@media (min-width: 768px) {
+  /* Navbar Desktop Override */
+  .logo {
+    font-size: 1.8rem;
+  }
+  .split-container {
+    flex-direction: row; /* Put the image and text side-by-side */
+    align-items: center;
+  }
+
+  .split-image,
+  .split-text {
+    flex: 1; /* Both sides take up exactly 50% */
+  }
+
+  .split-image img {
+    height: 500px; /* Taller images on desktop */
+  }
+}
