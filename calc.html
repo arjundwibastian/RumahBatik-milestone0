@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/calc.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Rumah Batik - Services</title>
+  </head>
+  <body>
+    <nav class="navbar-section">
+      <h1><a class="logo" href="Home.html">Rumah Batik</a></h1>
+
+      <input type="checkbox" class="menu-toggle" id="mobile-menu-toggle" />
+      <label for="mobile-menu-toggle" class="menu-icon">&#9776;</label>
+      <div class="nav-links-container">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="ProductsGallery.html">Gallery</a></li>
+          <li><a href="login.html">Login/Register</a></li>
+          <li><a href="About.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="calc.html"> Calculate shipping cost</a></li>
+        </ul>
+      </div>
+    </nav>
+    <main class="shipping-section">
+      <div class="calculator-card">
+        <div class="calc-header">
+          <h2>Shipping Estimator</h2>
+          <p>Calculate your international freight costs.</p>
+        </div>
+
+        <form id="shippingForm" class="calc-form">
+          <div class="input-group">
+            <label for="region">Destination Region</label>
+            <select id="region" required>
+              <option value="" disabled selected>Select a region...</option>
+              <option value="asia">Asia Pacific</option>
+              <option value="europe">Europe (EU & UK)</option>
+              <option value="na">North America</option>
+              <option value="mena">Middle East & Africa</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="quantity">Total Items (Pieces)</label>
+            <input
+              type="number"
+              id="quantity"
+              min="1"
+              placeholder="e.g., 50"
+              required
+            />
+          </div>
+
+          <button type="submit" class="form-button full-width">
+            Calculate Estimate
+          </button>
+        </form>
+
+        <div id="resultBox" class="result-box hidden">
+          <h3>Estimated Cost: <span id="totalCost">$0.00</span></h3>
+          <p id="calcBreakdown" class="breakdown-text">
+            Base rate + per item fee
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer id="contact" class="footer">
+      <div class="footer-bottom">
+        <p>&copy; 2026 Rumah Batik Indonesia. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="calc.js"></script>
+  </body>
+</html>
