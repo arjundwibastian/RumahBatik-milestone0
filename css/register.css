@@ -124,7 +124,6 @@ ul {
   border-color: #2c3e50;
 }
 
-/* Actions (Remember me & Forgot Password) */
 .form-actions {
   display: flex;
   justify-content: space-between;
@@ -174,7 +173,6 @@ ul {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
 }
 
-/* Mobile First: Form row stacks vertically by default */
 .form-row {
   display: flex;
   flex-direction: column;
